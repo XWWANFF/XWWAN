@@ -18,7 +18,7 @@
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-        "Changelog":  "0.2.0.0：主窗口对齐 XSZToolbox 配置窗口风格（分类导航 + 模块卡片 + 搜索）；品质降低模块加入降品质确认框校验。",
+        "Changelog":  "0.2.0.0；",
         "LastUpdate":  "1797524014"
     }
 ]
