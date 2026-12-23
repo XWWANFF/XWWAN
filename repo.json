@@ -1,0 +1,24 @@
+[
+  {
+    "Author": "xwwan",
+    "Name": "XWWAN",
+    "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
+    "InternalName": "XWWAN",
+    "AssemblyVersion": "0.4.65.198",
+    "TestingAssemblyVersion": "0.4.65.198",
+    "RepoUrl": "https://github.com/XWWANFF/XWWAN",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "个人自用的 FF14 小工具箱。",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Tags": [
+      "utility"
+    ],
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
+    "Changelog": "0.4.65.198：增强反编译保护（名称混淆、字符串加密、不透明谓词、去除调试信息）；兼容 repo.json 插件源入口；修复移植模块被误识别为插件入口的问题。",
+    "LastUpdate": "1798027446"
+  }
+]
