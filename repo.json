@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "0.4.65.198：增强反编译保护（名称混淆、字符串加密、不透明谓词、去除调试信息）；兼容 repo.json 插件源入口；修复移植模块被误识别为插件入口的问题。",
+    "Changelog": "0.4.65.198：仅个人自用。",
     "LastUpdate": "1798027446"
   }
 ]
