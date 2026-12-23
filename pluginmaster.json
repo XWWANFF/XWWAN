@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.65.204",
-    "TestingAssemblyVersion": "0.4.65.204",
+    "AssemblyVersion": "0.4.65.205",
+    "TestingAssemblyVersion": "0.4.65.205",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "修复快捷选单按键崩溃：仅响应已适配窗口，聚焦其它窗口时不再扫描并合成点击任意按钮",
-    "LastUpdate": "1798036738"
+    "Changelog": "园圃助手新增右上角齿轮动作延迟设置：可调步进/地垄/超时/重试等全部延迟，并取消速度下限",
+    "LastUpdate": "1798043364"
   }
 ]
