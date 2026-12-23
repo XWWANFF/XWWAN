@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.65.203",
-    "TestingAssemblyVersion": "0.4.65.203",
+    "AssemblyVersion": "0.4.65.204",
+    "TestingAssemblyVersion": "0.4.65.204",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "修复园圃助手误触发：仅在房区且确认为园圃地块菜单时自动呼出，普通 NPC 交互不再打开",
-    "LastUpdate": "1798035622"
+    "Changelog": "修复快捷选单按键崩溃：仅响应已适配窗口，聚焦其它窗口时不再扫描并合成点击任意按钮",
+    "LastUpdate": "1798036738"
   }
 ]
