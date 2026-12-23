@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "0.4.65.199：反编译保护升级（运行时种子不透明谓词与垃圾块、全量字符串加密、Unicode 名称混淆、SuppressIldasm、JSON 模型与模块设置兼容保护，清除调试信息并移除发布包内 PDB/XML）；同步 GitHub 发布（repo.json/pluginmaster.json/latest.zip，不含 Releases）。",
+    "Changelog": "0.4.65.199：仅个人自用",
     "LastUpdate": "1798029392"
   }
 ]
