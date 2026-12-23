@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.65.200",
-    "TestingAssemblyVersion": "0.4.65.200",
+    "AssemblyVersion": "0.4.65.202",
+    "TestingAssemblyVersion": "0.4.65.202",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "0.4.65.200：修复全新安装时模块列表空白的问题——「仅显示收藏模块」精简模式默认关闭并可在设置中开关；旧配置若已收藏模块会自动保留精简模式。发布包继续使用混淆与反编译保护。",
-    "LastUpdate": "1798030289"
+    "Changelog": "0.4.65.202：精简分发包仅注册并展示当前收藏的 31 个模块，其余模块不随包提供（源码保留，后续可恢复）；移除白名单导致的登记检查误报。继续保留反编译保护。",
+    "LastUpdate": "1798031188"
   }
 ]
