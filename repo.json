@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.65.206",
-    "TestingAssemblyVersion": "0.4.65.206",
+    "AssemblyVersion": "0.4.65.207",
+    "TestingAssemblyVersion": "0.4.65.207",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "修复自动种植只种一垄：刷新园圃数据并支持一次种植周围全部可达园圃的所有空位",
-    "LastUpdate": "1798043646"
+    "Changelog": "修复移动速度模块在 PvP 战场不生效：移除 IsPvP 直接返回原速的限制",
+    "LastUpdate": "1798045783"
   }
 ]
