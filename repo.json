@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.65.209",
-    "TestingAssemblyVersion": "0.4.65.209",
+    "AssemblyVersion": "0.4.65.210",
+    "TestingAssemblyVersion": "0.4.65.210",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "发布版放出更好的传送界面模块（白名单 32 个模块），白名单启用时不再被收藏过滤隐藏",
-    "LastUpdate": "1798083871"
+    "Changelog": "更好的传送界面：同城选择城内以太之晶时优先直连都市传送网，不再读条传送到主水晶；直连失败时自动回退主水晶转乘流程。",
+    "LastUpdate": "1798088860"
   }
 ]
