@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.65.208",
-    "TestingAssemblyVersion": "0.4.65.208",
+    "AssemblyVersion": "0.4.65.209",
+    "TestingAssemblyVersion": "0.4.65.209",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "移动速度模块解除全部地图限制，默认倍率改为 1 倍",
-    "LastUpdate": "1798046114"
+    "Changelog": "发布版放出更好的传送界面模块（白名单 32 个模块），白名单启用时不再被收藏过滤隐藏",
+    "LastUpdate": "1798083871"
   }
 ]
