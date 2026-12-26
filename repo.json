@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.66.0",
-    "TestingAssemblyVersion": "0.4.66.0",
+    "AssemblyVersion": "0.4.66.1",
+    "TestingAssemblyVersion": "0.4.66.1",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,37 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "纳入 Daily Routines 三项能力：①射程扩展补 TargetArea 过滤（地面指定技能不再放大）；②新增「目标判定半径扩展」（GetRadius Hook，表情执行时自动暂停）；③移速支持分层倍率（区域/副本/普通 × 战斗中/周围有玩家/默认 + 临时倍率）。",
-    "LastUpdate": "1798263187"
-  },
-  {
-    "Author": "XeldarAlz,ShiinaShiro7",
-    "Name": "ShiroAutoTreasureMaps",
-    "Description": "基于XeldarAlz的Auto Treasure Maps，增加了组队挖宝、自动打工、G18剧透等功能。",
-    "InternalName": "ShiroAutoTreasureMaps",
-    "AssemblyVersion": "1.6.6.5",
-    "TestingAssemblyVersion": "1.6.6.5",
-    "RepoUrl": "https://github.com/ShiinaShiro7/DalamudPlugins/tree/main/sources/ShiroAutoTreasureMaps",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "Punchline": "手机低语：老实挖宝很枯燥吧！",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "Tags": [
-      "Treasure Hunt",
-      "Timeworn Maps",
-      "Treasure Coffer",
-      "Gil",
-      "Market Board",
-      "Gathering",
-      "Automation",
-      "Party"
-    ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/icon.png",
-    "Changelog": "打工模式拟人化延迟生效：收到队友标点后、以及接受传送邀请落地后，都会按「前往藏宝图」延迟（出发前往藏宝图）随机等待再开始移动。",
-    "LastUpdate": "1798279467"
+    "Changelog": "更好的传送界面：①修复没有都市传送网的大水晶（如摩杜纳「烈士庵」、尤卡图拉尔「茨菰村」）选择后不生效——group=0 直接走原生传送；②搜索框支持拼音全拼与首字母（「lsa」「lieshi」「ls」「l」都能搜到烈士庵，/xw bt 同样支持）。",
+    "LastUpdate": "1798279866"
   }
 ]
