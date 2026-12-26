@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.65.210",
-    "TestingAssemblyVersion": "0.4.65.210",
+    "AssemblyVersion": "0.4.65.212",
+    "TestingAssemblyVersion": "0.4.65.212",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,37 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "更好的传送界面：同城选择城内以太之晶时优先直连都市传送网，不再读条传送到主水晶；直连失败时自动回退主水晶转乘流程。",
-    "LastUpdate": "1798088860"
-  },
-  {
-    "Author": "XeldarAlz,ShiinaShiro7",
-    "Name": "ShiroAutoTreasureMaps",
-    "Description": "基于XeldarAlz的Auto Treasure Maps，增加了组队挖宝、自动打工、G18剧透等功能。",
-    "InternalName": "ShiroAutoTreasureMaps",
-    "AssemblyVersion": "1.6.6.0",
-    "TestingAssemblyVersion": "1.6.6.0",
-    "RepoUrl": "https://github.com/ShiinaShiro7/DalamudPlugins/tree/main/sources/ShiroAutoTreasureMaps",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "Punchline": "手机低语：老实挖宝很枯燥吧！",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "Tags": [
-      "Treasure Hunt",
-      "Timeworn Maps",
-      "Treasure Coffer",
-      "Gil",
-      "Market Board",
-      "Gathering",
-      "Automation",
-      "Party"
-    ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/icon.png",
-    "Changelog": "打工模式跨区域前往不再主动传送：等待队友传送后弹出的邀请框并点击接受，传送落地确认已在目标区域后再寻路。",
-    "LastUpdate": "1798190098"
+    "Changelog": "更好的传送界面：同城传送主以太之光（大水晶）改走都市传送网，不再触发 5 秒传送读条",
+    "LastUpdate": "1798262063"
   }
 ]
