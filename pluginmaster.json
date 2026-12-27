@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.66.39",
-    "TestingAssemblyVersion": "0.4.66.39",
+    "AssemblyVersion": "0.4.66.40",
+    "TestingAssemblyVersion": "0.4.66.40",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,37 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "0.4.66.39：拉拉菲尔瞬间返回无读条；新增咏唱缩减、复唱缩减·快速结印、移动读条、状态屏蔽、目标带状态取消选中、最大军衔、数值伪装、PVP 胜场伪装、即刻退本（无视战斗）；无限冲刺补充深宫/无人岛。",
-    "LastUpdate": "1798381628"
-  },
-  {
-    "Author": "XeldarAlz,ShiinaShiro7",
-    "Name": "XwwanAutoTreasureMaps",
-    "Description": "基于XeldarAlz的Auto Treasure Maps，增加了组队挖宝、自动打工、G18剧透等功能。",
-    "InternalName": "XwwanAutoTreasureMaps",
-    "AssemblyVersion": "1.6.6.8",
-    "TestingAssemblyVersion": "1.6.6.8",
-    "RepoUrl": "https://github.com/ShiinaShiro7/DalamudPlugins/tree/main/sources/ShiroAutoTreasureMaps",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "Punchline": "手机低语：老实挖宝很枯燥吧！",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "Tags": [
-      "Treasure Hunt",
-      "Timeworn Maps",
-      "Treasure Coffer",
-      "Gil",
-      "Market Board",
-      "Gathering",
-      "Automation",
-      "Party"
-    ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XwwanAutoTreasureMaps/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XwwanAutoTreasureMaps/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XwwanAutoTreasureMaps/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XwwanAutoTreasureMaps/icon.png",
-    "Changelog": "插件更名为 XwwanAutoTreasureMaps：程序集、内部名称、窗口标题与插件清单同步更新，并自动迁移旧 ShiroAutoTreasureMaps 配置（拟人化延迟、寻路引擎等设置保留）；旧插件可用后卸载。",
-    "LastUpdate": "1798386158"
+    "Changelog": "0.4.66.40：即刻传送重写为无读条瞬间到达（移植 TeleportNoCast：拦截传送指令→地底位置包→重放传送指令并触发传送动作，可选「周围有玩家时照常读条」）；各模块传送入口统一走原生传送指令出口，均可被即刻传送接管。",
+    "LastUpdate": "1798386942"
   }
 ]
