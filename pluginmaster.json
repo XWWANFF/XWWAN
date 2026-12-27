@@ -26,8 +26,8 @@
     "Name": "ShiroAutoTreasureMaps",
     "Description": "基于XeldarAlz的Auto Treasure Maps，增加了组队挖宝、自动打工、G18剧透等功能。",
     "InternalName": "ShiroAutoTreasureMaps",
-    "AssemblyVersion": "1.6.6.6",
-    "TestingAssemblyVersion": "1.6.6.6",
+    "AssemblyVersion": "1.6.6.7",
+    "TestingAssemblyVersion": "1.6.6.7",
     "RepoUrl": "https://github.com/ShiinaShiro7/DalamudPlugins/tree/main/sources/ShiroAutoTreasureMaps",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -48,7 +48,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/icon.png",
-    "Changelog": "新增寻路引擎二选一：设置页左侧「寻路」中可在 vnavmesh 与 Navex 之间切换；选择 Navex 时自动改用其地面/飞行/潜水导航 IPC，未选中的寻路插件不再强制要求。",
-    "LastUpdate": "1798382879"
+    "Changelog": "vnavmesh 与 Navex 改为真正的二选一：安装任意一个即可运行，不再要求两个都装；未安装当前所选引擎时会自动改用已安装的另一个，插件页标注「二选一」，缺少两个时才提示需要寻路插件。",
+    "LastUpdate": "1798383234"
   }
 ]
