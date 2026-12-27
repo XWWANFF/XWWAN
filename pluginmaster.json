@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.66.40",
-    "TestingAssemblyVersion": "0.4.66.40",
+    "AssemblyVersion": "0.4.66.41",
+    "TestingAssemblyVersion": "0.4.66.41",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "0.4.66.40：即刻传送重写为无读条瞬间到达（移植 TeleportNoCast：拦截传送指令→地底位置包→重放传送指令并触发传送动作，可选「周围有玩家时照常读条」）；各模块传送入口统一走原生传送指令出口，均可被即刻传送接管。",
-    "LastUpdate": "1798386942"
+    "Changelog": "0.4.66.41：移除「红丸模块」分类（原模块按功能归入现有分类）；模块卡片不再显示 DR / XSZ / Omni / 高风险标签。",
+    "LastUpdate": "1798387231"
   }
 ]
