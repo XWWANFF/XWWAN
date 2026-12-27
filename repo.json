@@ -23,11 +23,11 @@
   },
   {
     "Author": "XeldarAlz,ShiinaShiro7",
-    "Name": "ShiroAutoTreasureMaps",
+    "Name": "XwwanAutoTreasureMaps",
     "Description": "基于XeldarAlz的Auto Treasure Maps，增加了组队挖宝、自动打工、G18剧透等功能。",
-    "InternalName": "ShiroAutoTreasureMaps",
-    "AssemblyVersion": "1.6.6.7",
-    "TestingAssemblyVersion": "1.6.6.7",
+    "InternalName": "XwwanAutoTreasureMaps",
+    "AssemblyVersion": "1.6.6.8",
+    "TestingAssemblyVersion": "1.6.6.8",
     "RepoUrl": "https://github.com/ShiinaShiro7/DalamudPlugins/tree/main/sources/ShiroAutoTreasureMaps",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -44,11 +44,11 @@
       "Automation",
       "Party"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/ShiroAutoTreasureMaps/icon.png",
-    "Changelog": "vnavmesh 与 Navex 改为真正的二选一：安装任意一个即可运行，不再要求两个都装；未安装当前所选引擎时会自动改用已安装的另一个，插件页标注「二选一」，缺少两个时才提示需要寻路插件。",
-    "LastUpdate": "1798383234"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XwwanAutoTreasureMaps/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XwwanAutoTreasureMaps/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XwwanAutoTreasureMaps/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XwwanAutoTreasureMaps/icon.png",
+    "Changelog": "插件更名为 XwwanAutoTreasureMaps：程序集、内部名称、窗口标题与插件清单同步更新，并自动迁移旧 ShiroAutoTreasureMaps 配置（拟人化延迟、寻路引擎等设置保留）；旧插件可用后卸载。",
+    "LastUpdate": "1798386158"
   }
 ]
