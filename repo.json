@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.66.3",
-    "TestingAssemblyVersion": "0.4.66.3",
+    "AssemblyVersion": "0.4.66.4",
+    "TestingAssemblyVersion": "0.4.66.4",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "即刻返回按 DR InstantReturn 重写（Hook 原生返回函数，改发 ReturnIfNotLalafell 秒回）；新增即刻传送（压缩传送 5 秒读条）；两者纳入发布白名单（34→36 模块）",
-    "LastUpdate": "1798356350"
+    "Changelog": "更好的传送界面：修复跨城传送城内水晶（如联合商城）卡住——跨城目标不再就地交互当前城市水晶，改为飞到所属主水晶后换乘都市传送网；都市传送网列表查不到目标时 2.5 秒快速改走主水晶，不再干等 30 秒",
+    "LastUpdate": "1798358020"
   }
 ]
