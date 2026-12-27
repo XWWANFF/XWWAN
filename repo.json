@@ -2,14 +2,14 @@
   {
     "Author": "xwwan",
     "Name": "XWWAN",
-    "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
+    "Description": "个人定制的小工具箱",
     "InternalName": "XWWAN",
     "AssemblyVersion": "0.4.66.41",
     "TestingAssemblyVersion": "0.4.66.41",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "Punchline": "个人自用的 FF14 小工具箱。",
+    "Punchline": "个人自用的小工具箱。",
     "IsHide": false,
     "IsTestingExclusive": false,
     "Tags": [
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "0.4.66.41：移除「红丸模块」分类（原模块按功能归入现有分类）；模块卡片不再显示 DR / XSZ / Omni / 高风险标签。",
+    "Changelog": "0.4.66.41：",
     "LastUpdate": "1798387231"
   }
 ]
