@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.66.1",
-    "TestingAssemblyVersion": "0.4.66.1",
+    "AssemblyVersion": "0.4.66.3",
+    "TestingAssemblyVersion": "0.4.66.3",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "更好的传送界面：①修复没有都市传送网的大水晶（如摩杜纳「烈士庵」、尤卡图拉尔「茨菰村」）选择后不生效——group=0 直接走原生传送；②搜索框支持拼音全拼与首字母（「lsa」「lieshi」「ls」「l」都能搜到烈士庵，/xw bt 同样支持）。",
-    "LastUpdate": "1798279866"
+    "Changelog": "即刻返回按 DR InstantReturn 重写（Hook 原生返回函数，改发 ReturnIfNotLalafell 秒回）；新增即刻传送（压缩传送 5 秒读条）；两者纳入发布白名单（34→36 模块）",
+    "LastUpdate": "1798356350"
   }
 ]
