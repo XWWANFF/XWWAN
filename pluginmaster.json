@@ -4,8 +4,8 @@
     "Name": "XWWAN",
     "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.66.43",
-    "TestingAssemblyVersion": "0.4.66.43",
+    "AssemblyVersion": "0.4.66.46",
+    "TestingAssemblyVersion": "0.4.66.46",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "0.4.66.43：移植 KeitaToolbox 三项功能——挖宝预测（选门 / 转盘 / G18 巡梦金库预测，支持小队播报 / Toast / TTS）、团辅管理（自动移除指定团辅 + 检测队友团辅被提前点掉）、自动退出任务（白名单自动退本 / 导师随机必退 / 立即退出 / 跳过高端）；另含 0.4.66.42 虚空功能完整移植（修理工 / 传唤铃 / 储物柜 / 双色宝石商店 / 水晶与风脉解锁 / PVP 摸点）。",
-    "LastUpdate": "1798430829"
+    "Changelog": "0.4.66.46：重写内存回收（参考 MemSweep，支持手动 / 定时 / 阈值自动快速裁剪工作集，可选托管堆回收与 LOH 压缩，含清理历史与内存曲线，指令 /xw mem）；另含 0.4.66.45 隐藏源码合并放出 7 个主题模块（副本助手 / 副本提醒 / 职业自动化 / 战斗便利 / 界面与便利 / 日常与系统 / 传送与返回增强，共 86 项功能）与模块卡片仅保留分类标签；0.4.66.44 全部 PvP 功能整合为「PVP与战场」（战场点位提示 / 摸点 / PvP 远程区域交互 +40 码 / 击杀数 / 技能栏优化 / 胜场伪装）。",
+    "LastUpdate": "1798436740"
   }
 ]
