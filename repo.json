@@ -2,14 +2,14 @@
   {
     "Author": "xwwan",
     "Name": "XWWAN",
-    "Description": "个人定制的小工具箱",
+    "Description": "个人定制的小工具箱，按需集成自己玩 FF14 时想要的功能模块。",
     "InternalName": "XWWAN",
-    "AssemblyVersion": "0.4.66.41",
-    "TestingAssemblyVersion": "0.4.66.41",
+    "AssemblyVersion": "0.4.66.43",
+    "TestingAssemblyVersion": "0.4.66.43",
     "RepoUrl": "https://github.com/XWWANFF/XWWAN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "Punchline": "个人自用的小工具箱。",
+    "Punchline": "个人自用的 FF14 小工具箱。",
     "IsHide": false,
     "IsTestingExclusive": false,
     "Tags": [
@@ -18,7 +18,7 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/XWWANFF/XWWAN/main/XWWAN/latest.zip",
-    "Changelog": "0.4.66.41：",
-    "LastUpdate": "1798387231"
+    "Changelog": "0.4.66.43：移植 KeitaToolbox 三项功能——挖宝预测（选门 / 转盘 / G18 巡梦金库预测，支持小队播报 / Toast / TTS）、团辅管理（自动移除指定团辅 + 检测队友团辅被提前点掉）、自动退出任务（白名单自动退本 / 导师随机必退 / 立即退出 / 跳过高端）；另含 0.4.66.42 虚空功能完整移植（修理工 / 传唤铃 / 储物柜 / 双色宝石商店 / 水晶与风脉解锁 / PVP 摸点）。",
+    "LastUpdate": "1798430829"
   }
 ]
